@@ -1,1 +1,3 @@
-Welcome to the PG-Articles wiki!
+# **Welcome to the PG-Articles wiki!**
+
+[PostgreSQL翻译文章说明](https://github.com/chenhedui/PG-Articles/wiki/PostgreSQL%E6%96%87%E7%AB%A0%E7%BF%BB%E8%AF%91%E8%AF%B4%E6%98%8E)
